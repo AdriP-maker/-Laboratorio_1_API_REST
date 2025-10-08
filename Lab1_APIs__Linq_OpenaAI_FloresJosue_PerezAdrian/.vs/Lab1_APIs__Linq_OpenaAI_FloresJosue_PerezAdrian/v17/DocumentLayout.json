@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Proyectos visual\\Apis\\Lab1_APIs__Linq_OpenaAI_FloresJosue_PerezAdrian\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C704DB28-3688-4BC3-95D7-65EFCCC5D90D}|Lab1_APIs__Linq_OpenaAI_FloresJosue_PerezAdrian\\Lab1_APIs__Linq_OpenaAI_FloresJosue_PerezAdrian.csproj|d:\\proyectos visual\\apis\\lab1_apis__linq_openaai_floresjosue_perezadrian\\lab1_apis__linq_openaai_floresjosue_perezadrian\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C704DB28-3688-4BC3-95D7-65EFCCC5D90D}|Lab1_APIs__Linq_OpenaAI_FloresJosue_PerezAdrian\\Lab1_APIs__Linq_OpenaAI_FloresJosue_PerezAdrian.csproj|solutionrelative:lab1_apis__linq_openaai_floresjosue_perezadrian\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Proyectos visual\\Apis\\Lab1_APIs__Linq_OpenaAI_FloresJosue_PerezAdrian\\Lab1_APIs__Linq_OpenaAI_FloresJosue_PerezAdrian\\Program.cs",
+              "RelativeDocumentMoniker": "Lab1_APIs__Linq_OpenaAI_FloresJosue_PerezAdrian\\Program.cs",
+              "ToolTip": "D:\\Proyectos visual\\Apis\\Lab1_APIs__Linq_OpenaAI_FloresJosue_PerezAdrian\\Lab1_APIs__Linq_OpenaAI_FloresJosue_PerezAdrian\\Program.cs",
+              "RelativeToolTip": "Lab1_APIs__Linq_OpenaAI_FloresJosue_PerezAdrian\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T15:46:36.164Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
