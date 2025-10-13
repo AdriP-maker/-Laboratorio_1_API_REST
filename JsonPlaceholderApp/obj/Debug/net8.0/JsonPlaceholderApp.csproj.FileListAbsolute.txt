@@ -1,0 +1,38 @@
+C:\Users\Mipro\source\repos\JsonPlaceholderApp\bin\Debug\net8.0\JsonPlaceholderApp.exe
+C:\Users\Mipro\source\repos\JsonPlaceholderApp\bin\Debug\net8.0\JsonPlaceholderApp.deps.json
+C:\Users\Mipro\source\repos\JsonPlaceholderApp\bin\Debug\net8.0\JsonPlaceholderApp.runtimeconfig.json
+C:\Users\Mipro\source\repos\JsonPlaceholderApp\bin\Debug\net8.0\JsonPlaceholderApp.dll
+C:\Users\Mipro\source\repos\JsonPlaceholderApp\bin\Debug\net8.0\JsonPlaceholderApp.pdb
+C:\Users\Mipro\source\repos\JsonPlaceholderApp\obj\Debug\net8.0\JsonPlaceholderApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mipro\source\repos\JsonPlaceholderApp\obj\Debug\net8.0\JsonPlaceholderApp.AssemblyInfoInputs.cache
+C:\Users\Mipro\source\repos\JsonPlaceholderApp\obj\Debug\net8.0\JsonPlaceholderApp.AssemblyInfo.cs
+C:\Users\Mipro\source\repos\JsonPlaceholderApp\obj\Debug\net8.0\JsonPlaceholderApp.csproj.CoreCompileInputs.cache
+C:\Users\Mipro\source\repos\JsonPlaceholderApp\obj\Debug\net8.0\JsonPlaceholderApp.dll
+C:\Users\Mipro\source\repos\JsonPlaceholderApp\obj\Debug\net8.0\refint\JsonPlaceholderApp.dll
+C:\Users\Mipro\source\repos\JsonPlaceholderApp\obj\Debug\net8.0\JsonPlaceholderApp.pdb
+C:\Users\Mipro\source\repos\JsonPlaceholderApp\obj\Debug\net8.0\JsonPlaceholderApp.genruntimeconfig.cache
+C:\Users\Mipro\source\repos\JsonPlaceholderApp\obj\Debug\net8.0\ref\JsonPlaceholderApp.dll
+C:\Users\Mipro\source\repos\JsonPlaceholderApp\bin\Debug\net8.0\OpenAI.dll
+C:\Users\Mipro\source\repos\JsonPlaceholderApp\bin\Debug\net8.0\System.ClientModel.dll
+C:\Users\Mipro\source\repos\JsonPlaceholderApp\bin\Debug\net8.0\System.Memory.Data.dll
+C:\Users\Mipro\source\repos\JsonPlaceholderApp\obj\Debug\net8.0\JsonPlaceholderApp.csproj.AssemblyReference.cache
+C:\Users\Mipro\source\repos\JsonPlaceholderApp\obj\Debug\net8.0\JsonPlac.E2AC059E.Up2Date
+D:\Proyectos visual\JsonPlaceholderApp\obj\Debug\net8.0\JsonPlaceholderApp.dll
+D:\Proyectos visual\JsonPlaceholderApp\obj\Debug\net8.0\refint\JsonPlaceholderApp.dll
+D:\Proyectos visual\JsonPlaceholderApp\obj\Debug\net8.0\JsonPlaceholderApp.pdb
+D:\Proyectos visual\JsonPlaceholderApp\bin\Debug\net8.0\JsonPlaceholderApp.exe
+D:\Proyectos visual\JsonPlaceholderApp\bin\Debug\net8.0\JsonPlaceholderApp.deps.json
+D:\Proyectos visual\JsonPlaceholderApp\bin\Debug\net8.0\JsonPlaceholderApp.runtimeconfig.json
+D:\Proyectos visual\JsonPlaceholderApp\bin\Debug\net8.0\JsonPlaceholderApp.dll
+D:\Proyectos visual\JsonPlaceholderApp\bin\Debug\net8.0\JsonPlaceholderApp.pdb
+D:\Proyectos visual\JsonPlaceholderApp\bin\Debug\net8.0\OpenAI.dll
+D:\Proyectos visual\JsonPlaceholderApp\bin\Debug\net8.0\System.ClientModel.dll
+D:\Proyectos visual\JsonPlaceholderApp\bin\Debug\net8.0\System.Memory.Data.dll
+D:\Proyectos visual\JsonPlaceholderApp\obj\Debug\net8.0\JsonPlaceholderApp.csproj.AssemblyReference.cache
+D:\Proyectos visual\JsonPlaceholderApp\obj\Debug\net8.0\JsonPlaceholderApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\Proyectos visual\JsonPlaceholderApp\obj\Debug\net8.0\JsonPlaceholderApp.AssemblyInfoInputs.cache
+D:\Proyectos visual\JsonPlaceholderApp\obj\Debug\net8.0\JsonPlaceholderApp.AssemblyInfo.cs
+D:\Proyectos visual\JsonPlaceholderApp\obj\Debug\net8.0\JsonPlaceholderApp.csproj.CoreCompileInputs.cache
+D:\Proyectos visual\JsonPlaceholderApp\obj\Debug\net8.0\JsonPlac.E2AC059E.Up2Date
+D:\Proyectos visual\JsonPlaceholderApp\obj\Debug\net8.0\JsonPlaceholderApp.genruntimeconfig.cache
+D:\Proyectos visual\JsonPlaceholderApp\obj\Debug\net8.0\ref\JsonPlaceholderApp.dll
